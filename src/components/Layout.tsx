@@ -50,7 +50,7 @@ export const Layout: React.FC<LayoutProps> = ({ page, onNavigate, children }) =>
             <CircleDollarSign size={20} />
           </div>
           <div>
-            <p className="font-bold text-sm leading-tight">Finanzas Bimoneda</p>
+            <p className="font-bold text-sm leading-tight">Tellebi</p>
             <p className="text-[11px] text-slate-400">C$ · USD</p>
           </div>
         </div>
